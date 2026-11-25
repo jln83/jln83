@@ -184,8 +184,8 @@
           <details class="tech"><summary><span class="tech__name">Technitium</span><span class="tech__role">DNS interne</span></summary>
             <p>Noms internes pour chaque service (indispensable au routage Traefik et aux certificats), blocage de domaines, et résolution chiffrée vers l'extérieur.</p>
           </details>
-          <details class="tech"><summary><span class="tech__name">WireGuard</span><span class="tech__role">VPN d'administration</span></summary>
-            <p>Cryptographie moderne (Curve25519), code minimal donc surface d'attaque réduite. Même à distance, on arrive dans un segment soumis aux règles du pare-feu.</p>
+          <details class="tech"><summary><span class="tech__name">NetBird</span><span class="tech__role">VPN d'administration</span></summary>
+            <p>Réseau privé construit sur WireGuard (cryptographie moderne, code minimal), hébergé sur le Raspberry Pi. Même à distance, on arrive dans un segment soumis aux règles du pare-feu.</p>
           </details>
           <details class="tech"><summary><span class="tech__name">Authelia</span><span class="tech__role">SSO · 2FA</span></summary>
             <p>Portail d'authentification devant chaque service, TOTP et WebAuthn. <em>Plutôt que Keycloak</em> : un binaire léger, pensé pour accompagner un reverse proxy.</p>
@@ -253,9 +253,9 @@
                 <li class="is-done">Conventions Proxmox (IDs, ponts réseau)</li>
                 <li class="is-done">Plan d'adressage PROD / LABO</li>
                 <li class="is-done">VM OPNsense installée</li>
-                <li class="is-doing">Matrice de flux et règles de pare-feu</li>
-                <li>DNS interne · Traefik · WireGuard</li>
-                <li>LLDAP puis Authelia avec 2FA</li>
+                <li class="is-done">Matrice de flux et règles de pare-feu</li>
+                <li class="is-done">DNS interne · Traefik · NetBird</li>
+                <li class="is-doing">LLDAP puis Authelia avec 2FA</li>
               </ul>
             </div>
           </li>
@@ -294,7 +294,7 @@
             <div><dt>CPU</dt><dd>Intel Core i5-6600K · 4 cœurs</dd></div>
             <div><dt>RAM</dt><dd>16 Go DDR4</dd></div>
             <div><dt>Stockage</dt><dd>~340 Go</dd></div>
-            <div><dt>Annexe</dt><dd>Raspberry Pi (WireGuard)</dd></div>
+            <div><dt>Annexe</dt><dd>Raspberry Pi (NetBird)</dd></div>
           </dl>
         </div>
         <div class="block block--compact reveal">
